@@ -43,7 +43,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .audit li{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:1rem 0;border-bottom:1px solid #BCC1D0}
 .audit b{display:block;font-family:var(--d);font-size:.8rem;margin-bottom:.15rem}.audit .now{color:var(--soft)}
 .addons{margin:0 0 2rem;max-width:46rem;border-top:1px solid #BCC1D0}.addons div{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding:.85rem 0;border-bottom:1px solid #BCC1D0}.addons b{font-weight:600}.addons span{white-space:nowrap;font-variant-numeric:tabular-nums}.addons p{grid-column:1/-1;margin:0;color:var(--soft);font-size:.95rem}
-.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:2rem}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-bottom:2rem}
 .offer{background:var(--white);border:1px solid #BCC1D0;border-radius:12px;padding:1.5rem}
 .offer.rec{background:var(--deep);color:#e7f2f3;border-color:var(--deep)}
 .offer .tag{font-family:var(--d);font-size:.8rem;color:var(--water);font-weight:600}.offer.rec .tag{color:var(--foam)}
@@ -509,9 +509,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;
   <li><div class="now"><b>Aujourd'hui</b>Des photos de 1 à 2 Mo chargées telles quelles et un diaporama lourd, sans bouton d'appel toujours visible sur mobile.</div><div><b>Avec la refonte</b>Une page légère, une barre Appeler / Estimer en bas de l'écran, et une version anglaise pour la clientèle internationale d'Aix.</div></li>
  </ul>
  <div class="offers">
-  <div class="offer"><span class="tag">Essentiel</span><h3>Signature</h3><p class="price">1 900 €</p><p class="alt">ou 0 € puis 119 €/mois sur 24 mois, maintenance incluse</p><ul><li>Refonte jusqu'à 6 pages, FR et EN</li><li>Formulaire de devis, avis Google, barre d'appel mobile</li><li>Référencement local</li><li>En ligne en moins d'une semaine</li></ul></div>
-  <div class="offer"><span class="tag">Conversion</span><h3>Croissance</h3><p class="price">2 900 €</p><p class="alt">ou 0 € puis 169 €/mois sur 24 mois</p><ul><li>Signature + estimateur de budget</li><li>FR, EN, IT</li><li>4 pages par ville</li><li>Suivi mensuel des demandes</li><li>En ligne en moins d'une semaine</li></ul></div>
-  <div class="offer rec"><span class="tag">Ce que vous venez de voir</span><h3>Immersion</h3><p class="price">4 900 €</p><p class="alt">ou 0 € puis 279 €/mois sur 24 mois</p><ul><li>Croissance + eau de piscine animée en temps réel (WebGL)</li><li>Pose d'une coque et galerie animées au défilement, à 120 images/s</li><li>Bassin 3D configurable, de jour comme de nuit</li><li>En ligne en deux semaines</li></ul></div>
+  <div class="offer"><span class="tag">Pour démarrer</span><h3>Starter</h3><p class="price">490 €</p><p class="alt">ou 0 € puis 39 €/mois sur 24 mois, hébergement inclus</p><ul><li>Site vitrine sur un modèle adapté à votre métier</li><li>Vos textes et vos photos, jusqu'à 3 pages</li><li>Formulaire de devis, barre d'appel mobile</li><li>En ligne en 48 h</li></ul></div>
+  <div class="offer"><span class="tag">Essentiel</span><h3>Standard</h3><p class="price">990 €</p><p class="alt">ou 0 € puis 69 €/mois sur 24 mois, maintenance incluse</p><ul><li>Refonte jusqu'à 4 pages, en français</li><li>Formulaire de devis, avis Google, barre d'appel mobile</li><li>Référencement local de base</li><li>En ligne en moins d'une semaine</li></ul></div>
+  <div class="offer"><span class="tag">Conversion</span><h3>Premium</h3><p class="price">1 900 €</p><p class="alt">ou 0 € puis 119 €/mois sur 24 mois, maintenance incluse</p><ul><li>Refonte jusqu'à 6 pages, FR et EN</li><li>Formulaire de devis, avis Google, barre d'appel mobile</li><li>Référencement local</li><li>En ligne en moins d'une semaine</li></ul></div>
+  <div class="offer rec"><span class="tag">Ce que vous venez de voir</span><h3>Signature</h3><p class="price">dès 2 900 €</p><p class="alt">ou 0 € puis 169 €/mois sur 24 mois, jusqu'à 4 900 € avec le bassin 3D complet</p><ul><li>Premium + estimateur de budget, FR, EN, IT</li><li>Eau de piscine animée en temps réel (WebGL), à 120 images/s</li><li>Pose d'une coque et galerie animées au défilement</li><li>Bassin 3D configurable, de jour comme de nuit</li><li>En ligne en deux semaines</li></ul></div>
  </div>
  <h3 style="margin:0 0 .5rem">Options, sans engagement de durée</h3>
 <div class="addons">
